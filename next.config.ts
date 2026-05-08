@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  basePath: "/china-travel",
+  assetPrefix: "/china-travel",
 };
 
 export default nextConfig;
